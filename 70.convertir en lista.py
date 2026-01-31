@@ -1,0 +1,7 @@
+tuple_original = (0,1,2,3)
+lista = list(tuple_original)
+print(lista)
+lista.append(4)
+print(lista)
+nueva_tupla = tuple(lista)
+print(nueva_tupla)
